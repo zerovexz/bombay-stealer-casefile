@@ -381,3 +381,8 @@ I am publishing these notes so others can recognise the same implementation patt
 ---
 
 *Tooling: Ghidra for static reverse engineering of a test build generated from the observed panel. Screenshots and code excerpts are limited to non-operational analysis; the dashboard image is redacted to remove account and licence details.*
+
+## Contributors
+
+- [zerovexz](https://github.com/zerovexz)
+- [btc3000iq](https://github.com/btc3000iq)
