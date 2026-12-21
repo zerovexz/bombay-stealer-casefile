@@ -386,3 +386,7 @@ I am publishing these notes so others can recognise the same implementation patt
 
 - [zerovexz](https://github.com/zerovexz)
 - [btc3000iq](https://github.com/btc3000iq)
+
+---
+
+See [CHANGELOG.md](CHANGELOG.md) for release notes and revision history.
