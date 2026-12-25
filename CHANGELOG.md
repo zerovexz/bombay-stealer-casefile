@@ -2,6 +2,12 @@
 
 This file tracks notable revisions to the Bombay Stealer analysis repository.
 
+## v1.2.0 - 2026-12-25
+
+- Renamed the repository to `bombay-stealer-casefile`.
+- Updated the README title, citation metadata, and repository links for the new name.
+- No change to the underlying analysis.
+
 ## v1.1.0 - 2026-12-25
 
 - Reworked the README and moved the repository into its archival layout.

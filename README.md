@@ -1,4 +1,4 @@
-# Bombay Stealer: Case Notes on a Builder-Generated Windows Sample
+# Bombay Stealer Casefile: Notes on a Builder-Generated Windows Sample
 
 > **What this report covers:** a static, independent reverse engineering pass over a Windows executable that I generated from a publicly reachable Bombay Stealer web panel. The suspicious Minecraft mod that led me to the panel is a **separate artifact** and is not included here. This repository contains no malware binaries, credentials, live operator configuration, or working payloads.
 

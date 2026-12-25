@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "Please cite this report when referencing the analysis."
 type: report
-title: "Bombay Stealer: Reverse Engineering Case Notes"
+title: "Bombay Stealer Casefile: Reverse Engineering Notes"
 authors:
   - name: "zerovexz"
-repository-code: "https://github.com/zerovexz/bombaystealer-analysis"
-url: "https://github.com/zerovexz/bombaystealer-analysis"
+repository-code: "https://github.com/zerovexz/bombay-stealer-casefile"
+url: "https://github.com/zerovexz/bombay-stealer-casefile"
 abstract: "Independent static reverse engineering of a Windows executable generated from the Bombay Stealer web panel, covering PE entry, runtime string decoding, persistence helpers, indicators, and a defensive cleanup script."
 keywords:
   - "reverse-engineering"
